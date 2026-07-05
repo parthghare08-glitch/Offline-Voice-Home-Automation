@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+.vscode/
+
+.idea/
+
+venv/
+
+env/
+
+vosk_models/
+
+*.zip
+
+.DS_Store
